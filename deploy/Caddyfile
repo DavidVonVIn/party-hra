@@ -1,0 +1,19 @@
+{
+	admin off
+}
+
+{$DOMAIN} {
+	encode gzip
+	header -Server
+	request_body {
+		max_size 1MB
+	}
+	respond /health 404
+	reverse_proxy hra:3000
+}
+
+# len pre kontrolu stavu vnútri kontajnera
+:8081 {
+	bind 127.0.0.1
+	respond "ok"
+}

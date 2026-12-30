@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+node.exe
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime state, backups, archives
+*.bin
+*.tgz
+*.zip
+
+# Card decks stay local, only the example is committed
+cards/*
+!cards/priklad.txt.vzor
+
+# Tooling / OS
+.deepeval/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+npm-debug.log*
+
+# Local-only hosting configs
+render.yaml

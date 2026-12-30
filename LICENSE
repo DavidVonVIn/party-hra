@@ -1,0 +1,43 @@
+Stolovka – Source-Available, Non-Commercial, No-AI License
+Copyright (c) 2026 dvvin. All rights reserved.
+
+The source code in this repository is published for viewing only. Publishing
+it does not place it in the public domain and does not grant an open-source
+license.
+
+1. PERMITTED USE
+   You may view the source code, and you may run the software for your own
+   private, non-commercial use (for example, playing with friends at home).
+
+2. PROHIBITED WITHOUT PRIOR WRITTEN PERMISSION OF THE COPYRIGHT HOLDER
+   a) Copying, reproducing, redistributing, re-uploading, mirroring or
+      publishing the software or any substantial part of it, in original or
+      modified form, except for forks created through GitHub's own interface
+      as required by the GitHub Terms of Service.
+   b) Creating and distributing derivative works.
+   c) Any commercial use, including selling, sublicensing, renting, offering
+      the software as a paid or ad-supported service, bundling it with a
+      product, or using it at commercial events.
+   d) Using the software, its source code, documentation or content
+      (including card texts) to train, fine-tune, evaluate, benchmark or
+      otherwise develop any artificial-intelligence or machine-learning model
+      or dataset.
+   e) Having the source code read, copied, ingested, summarized, rewritten or
+      reproduced by AI agents, coding assistants, LLM-based tools or automated
+      scrapers (including, without limitation, GPT/ChatGPT/Codex, Copilot,
+      Claude, Gemini and similar), for any purpose other than the copyright
+      holder's own development.
+
+3. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+4. TERMINATION
+   Any use that violates these terms immediately terminates all permissions
+   granted above.
+
+Third-party components keep their own licenses: public/vendor/three/LICENSE
+(MIT), public/fonts/OFL.txt (SIL Open Font License).
+
+For permission requests, contact the copyright holder via GitHub.

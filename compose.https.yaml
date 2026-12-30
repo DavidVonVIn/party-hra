@@ -1,0 +1,26 @@
+# Verejný server s vlastnou doménou: HTTPS certifikát vybaví Caddy sám.
+#   V .env nastav DOMAIN a ACCESS_CODE, doménu nasmeruj na server a otvor porty 80 a 443.
+#   docker compose -f compose.yaml -f compose.https.yaml up -d --build --wait
+services:
+  proxy:
+    image: caddy:2-alpine
+    cap_add: [NET_BIND_SERVICE]
+    ports: !override ["80:80", "443:443", "443:443/udp"]
+    volumes: !override
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - certifikaty:/data
+      - caddy-config:/config
+    environment:
+      DOMAIN: ${DOMAIN:?nastav DOMAIN v .env, napr. hra.mojadomena.sk}
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8081/"]
+    mem_limit: 128m
+  hra:
+    environment:
+      HOSTED: 1
+      PUBLIC_URL: https://${DOMAIN}
+      ACCESS_CODE: ${ACCESS_CODE:?nastav ACCESS_CODE v .env, aspon 6 znakov}
+
+volumes:
+  certifikaty:
+  caddy-config:

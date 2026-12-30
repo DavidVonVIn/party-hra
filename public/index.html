@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stolovka – stolové hry s kamarátmi</title>
+<meta name="description" content="Multiplayerové stolové hry v prehliadači. Karty bez hanby, Obesenec, kreslenie Čmáranica a 3D Minigolf. Stoly s heslom, avatary, chat.">
+<meta name="theme-color" content="#ffc91f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='8' y='10' width='30' height='42' rx='5' fill='%23111' stroke='%23fff' stroke-width='3' transform='rotate(-12 23 31)'/%3E%3Crect x='26' y='12' width='30' height='42' rx='5' fill='%23fff' stroke='%23111' stroke-width='3' transform='rotate(10 41 33)'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="games.css">
+<link rel="stylesheet" href="golf/golf.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="./" id="logo" aria-label="Stolovka – domov">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="10" width="30" height="42" rx="5" fill="#111" stroke="#fbf3ea" stroke-width="3" transform="rotate(-12 23 31)"/><rect x="26" y="12" width="30" height="42" rx="5" fill="#fbf3ea" stroke="#111" stroke-width="3" transform="rotate(10 41 33)"/></svg>
+    <span>Stolovka</span>
+  </a>
+  <div class="top-mid" id="topMid"></div>
+  <div class="top-actions">
+    <button class="icon-btn" id="btnRules" type="button" title="Pravidlá hry" aria-label="Pravidlá hry">
+      <svg viewBox="0 0 24 24"><path d="M5 4h9a5 5 0 0 1 5 5v11H8a3 3 0 0 1-3-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 9h6M9 13h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <button class="icon-btn" id="btnSound" type="button" title="Zvuk" aria-label="Zapnúť alebo vypnúť zvuk"></button>
+    <button class="me-chip" id="meChip" type="button" hidden aria-label="Upraviť profil"></button>
+  </div>
+</header>
+
+<main>
+  <!-- PROFIL -->
+  <section id="scrProfile" class="screen" hidden>
+    <div class="profile-wrap">
+      <div class="poster">
+        <div class="fan" aria-hidden="true">
+          <div class="card black f1"><p>Čo ma drží pri živote?</p><i>Karty bez hanby</i></div>
+          <div class="card white f2"><p>Fernet o desiatej ráno.</p><i>Karty bez hanby</i></div>
+          <div class="card white f3"><p>Pomstychtivý holub.</p><i>Karty bez hanby</i></div>
+        </div>
+        <h1>Stolové hry s&nbsp;kamarátmi. Každý hrá zo&nbsp;svojho telefónu.</h1>
+        <p class="lead">Založ stôl, zamkni ho heslom, pošli odkaz. Pri stole sa hrajú <b>Karty bez hanby</b>, <b>Obesenec</b>, <b>Čmáranica</b> a <b>Minigolf</b>.</p>
+      </div>
+      <form class="panel builder" id="profileForm" autocomplete="off">
+        <h2>Kto si sadá ku stolu?</h2>
+        <div class="av-top">
+          <div class="av-preview" id="avPreview"></div>
+          <div class="av-top-side">
+            <label class="field">Tvoje meno
+              <input id="nameInput" maxlength="20" autocomplete="nickname" required placeholder="napr. Zuzka" enterkeyhint="go">
+            </label>
+            <button type="button" id="avRandom" class="btn ghost">Náhodný avatar</button>
+          </div>
+        </div>
+        <div class="av-groups" id="avGroups"></div>
+        <button class="btn primary big" type="submit" id="profileSubmit">Ideme na to</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- LOBBY -->
+  <section id="scrLobby" class="screen" hidden>
+    <div class="lobby">
+      <div class="lobby-hero">
+        <div>
+          <h1>K&nbsp;ktorému stolu?</h1>
+          <p class="lead">Prisadni k otvorenému stolu, zadaj kód od kamaráta, alebo založ vlastný.</p>
+        </div>
+        <form id="joinCodeForm" class="code-form">
+          <input id="codeInput" placeholder="Kód stola" maxlength="5" autocapitalize="characters" aria-label="Kód stola" enterkeyhint="go">
+          <button class="btn" type="submit">Prisadnúť</button>
+        </form>
+      </div>
+      <div class="rooms-head">
+        <h2 class="sec-title">Otvorené stoly</h2>
+        <button class="btn primary" id="btnCreate" type="button">Založiť stôl</button>
+      </div>
+      <div class="rooms" id="roomsList"></div>
+      <h2 class="sec-title">Hry</h2>
+      <div class="games" id="gamesList"></div>
+    </div>
+  </section>
+
+  <!-- STÔL -->
+  <section id="scrRoom" class="screen room" hidden>
+    <div class="room-main">
+      <div class="stage" id="stage">
+        <div class="felt"><div class="center" id="center"></div></div>
+        <div class="seats" id="seats"></div>
+        <div id="board"></div>
+      </div>
+      <div class="dock" id="dock"></div>
+    </div>
+    <aside class="side" id="side" aria-label="Chat a hráči">
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab on" data-tab="chat" role="tab">Chat</button>
+        <button type="button" class="tab" data-tab="players" role="tab">Hráči</button>
+        <button type="button" class="tab" data-tab="history" role="tab">História</button>
+        <button type="button" class="icon-btn side-x" id="sideClose" aria-label="Zavrieť">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="tab-body" id="tabChat">
+        <div class="chat-log" id="chatLog" aria-live="polite"></div>
+        <div class="reacts" id="reacts">
+          <button type="button" data-r="haha">Haha!</button>
+          <button type="button" data-r="fuj">Fuj!</button>
+          <button type="button" data-r="wow">Wow!</button>
+          <button type="button" data-r="potlesk">Bravo!</button>
+          <button type="button" data-r="facepalm">Ach jaj…</button>
+        </div>
+        <form id="chatForm" class="chat-form">
+          <input id="chatInput" maxlength="300" placeholder="Napíš niečo…" autocomplete="off" aria-label="Správa" enterkeyhint="send">
+          <button class="btn primary" type="submit">Poslať</button>
+        </form>
+      </div>
+      <div class="tab-body" id="tabPlayers" hidden></div>
+      <div class="tab-body" id="tabHistory" hidden></div>
+    </aside>
+    <button class="fab" id="fabChat" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      Chat <span class="badge" id="chatBadge" hidden>0</span>
+    </button>
+  </section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button type="button" class="icon-btn modal-x" id="modalX" aria-label="Zavrieť">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="assertive"></div>
+<div class="idle-bar" id="idleBar" role="alert" hidden><span></span><button class="btn sm" type="button">Sme tu!</button></div>
+<div class="conn" id="connBanner" hidden>Spojenie sa prerušilo, pripájam sa znova…</div>
+<div class="confetti" id="confetti" aria-hidden="true"></div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="vendor/qrcode.js"></script>
+<script src="avatars.js"></script>
+<script src="ui.js"></script>
+<script src="games-ui.js"></script>
+<script src="/golf/core.js"></script>
+<script src="/golf/maps.js"></script>
+<script src="/golf/balls.js"></script>
+<script src="/golf/ui.js"></script>
+<script src="deck-parser.js"></script>
+<script src="pdf-cards.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

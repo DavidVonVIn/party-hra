@@ -1,0 +1,19 @@
+# Názov balíčka (zobrazí sa v nastaveniach stola)
+//
+// VZOR: tento súbor sa nenačíta, lebo nekončí na .txt.
+// Skopíruj ho ako napr. "preklad.txt", vlož doň karty a reštartuj server.
+// Každá karta na samostatnom riadku. Riadky začínajúce // sú poznámky.
+//
+// Prázdne miesto píš ako ____ (dve medzery = hrá sa dvojica kariet).
+// Otázku, na ktorú sa odpovedá dvoma kartami, označ na konci (vyber 2).
+
+[čierne]
+Čo ma drží pri živote?
+Novinka roka: ____.
+____ + ____ = láska na celý život.
+Ako vyzerá dokonalá nedeľa? (vyber 2)
+
+[biele]
+Fernet o desiatej ráno.
+Pomstychtivý holub.
+Bryndzové halušky s dvojitou slaninou.

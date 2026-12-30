@@ -1,0 +1,346 @@
+# Testovací balíček
+// Vymyslené karty len pre automatické testy.
+
+[čierne]
+Testovacia otázka 1: ____.
+Testovacia otázka 2: ____.
+Testovacia otázka 3: ____.
+Testovacia otázka 4: ____.
+Testovacia otázka 5: ____.
+Testovacia otázka 6: ____.
+Testovacia otázka 7: ____.
+Testovacia otázka 8: ____.
+Testovacia otázka 9: ____.
+Testovacia otázka 10: ____.
+Testovacia otázka 11: ____.
+Testovacia otázka 12: ____.
+Testovacia otázka 13: ____.
+Testovacia otázka 14: ____.
+Testovacia otázka 15: ____.
+Testovacia otázka 16: ____.
+Testovacia otázka 17: ____.
+Testovacia otázka 18: ____.
+Testovacia otázka 19: ____.
+Testovacia otázka 20: ____.
+Testovacia otázka 21: ____.
+Testovacia otázka 22: ____.
+Testovacia otázka 23: ____.
+Testovacia otázka 24: ____.
+Testovacia otázka 25: ____.
+Testovacia otázka 26: ____.
+Testovacia otázka 27: ____.
+Testovacia otázka 28: ____.
+Testovacia otázka 29: ____.
+Testovacia otázka 30: ____.
+Test 1: ____ a ____.
+Test 2: ____ a ____.
+Test 3: ____ a ____.
+Test 4: ____ a ____.
+Test 5: ____ a ____.
+Test 6: ____ a ____.
+Test 7: ____ a ____.
+Test 8: ____ a ____.
+Test 9: ____ a ____.
+Test 10: ____ a ____.
+
+[biele]
+Testovacia odpoveď 1.
+Testovacia odpoveď 2.
+Testovacia odpoveď 3.
+Testovacia odpoveď 4.
+Testovacia odpoveď 5.
+Testovacia odpoveď 6.
+Testovacia odpoveď 7.
+Testovacia odpoveď 8.
+Testovacia odpoveď 9.
+Testovacia odpoveď 10.
+Testovacia odpoveď 11.
+Testovacia odpoveď 12.
+Testovacia odpoveď 13.
+Testovacia odpoveď 14.
+Testovacia odpoveď 15.
+Testovacia odpoveď 16.
+Testovacia odpoveď 17.
+Testovacia odpoveď 18.
+Testovacia odpoveď 19.
+Testovacia odpoveď 20.
+Testovacia odpoveď 21.
+Testovacia odpoveď 22.
+Testovacia odpoveď 23.
+Testovacia odpoveď 24.
+Testovacia odpoveď 25.
+Testovacia odpoveď 26.
+Testovacia odpoveď 27.
+Testovacia odpoveď 28.
+Testovacia odpoveď 29.
+Testovacia odpoveď 30.
+Testovacia odpoveď 31.
+Testovacia odpoveď 32.
+Testovacia odpoveď 33.
+Testovacia odpoveď 34.
+Testovacia odpoveď 35.
+Testovacia odpoveď 36.
+Testovacia odpoveď 37.
+Testovacia odpoveď 38.
+Testovacia odpoveď 39.
+Testovacia odpoveď 40.
+Testovacia odpoveď 41.
+Testovacia odpoveď 42.
+Testovacia odpoveď 43.
+Testovacia odpoveď 44.
+Testovacia odpoveď 45.
+Testovacia odpoveď 46.
+Testovacia odpoveď 47.
+Testovacia odpoveď 48.
+Testovacia odpoveď 49.
+Testovacia odpoveď 50.
+Testovacia odpoveď 51.
+Testovacia odpoveď 52.
+Testovacia odpoveď 53.
+Testovacia odpoveď 54.
+Testovacia odpoveď 55.
+Testovacia odpoveď 56.
+Testovacia odpoveď 57.
+Testovacia odpoveď 58.
+Testovacia odpoveď 59.
+Testovacia odpoveď 60.
+Testovacia odpoveď 61.
+Testovacia odpoveď 62.
+Testovacia odpoveď 63.
+Testovacia odpoveď 64.
+Testovacia odpoveď 65.
+Testovacia odpoveď 66.
+Testovacia odpoveď 67.
+Testovacia odpoveď 68.
+Testovacia odpoveď 69.
+Testovacia odpoveď 70.
+Testovacia odpoveď 71.
+Testovacia odpoveď 72.
+Testovacia odpoveď 73.
+Testovacia odpoveď 74.
+Testovacia odpoveď 75.
+Testovacia odpoveď 76.
+Testovacia odpoveď 77.
+Testovacia odpoveď 78.
+Testovacia odpoveď 79.
+Testovacia odpoveď 80.
+Testovacia odpoveď 81.
+Testovacia odpoveď 82.
+Testovacia odpoveď 83.
+Testovacia odpoveď 84.
+Testovacia odpoveď 85.
+Testovacia odpoveď 86.
+Testovacia odpoveď 87.
+Testovacia odpoveď 88.
+Testovacia odpoveď 89.
+Testovacia odpoveď 90.
+Testovacia odpoveď 91.
+Testovacia odpoveď 92.
+Testovacia odpoveď 93.
+Testovacia odpoveď 94.
+Testovacia odpoveď 95.
+Testovacia odpoveď 96.
+Testovacia odpoveď 97.
+Testovacia odpoveď 98.
+Testovacia odpoveď 99.
+Testovacia odpoveď 100.
+Testovacia odpoveď 101.
+Testovacia odpoveď 102.
+Testovacia odpoveď 103.
+Testovacia odpoveď 104.
+Testovacia odpoveď 105.
+Testovacia odpoveď 106.
+Testovacia odpoveď 107.
+Testovacia odpoveď 108.
+Testovacia odpoveď 109.
+Testovacia odpoveď 110.
+Testovacia odpoveď 111.
+Testovacia odpoveď 112.
+Testovacia odpoveď 113.
+Testovacia odpoveď 114.
+Testovacia odpoveď 115.
+Testovacia odpoveď 116.
+Testovacia odpoveď 117.
+Testovacia odpoveď 118.
+Testovacia odpoveď 119.
+Testovacia odpoveď 120.
+Testovacia odpoveď 121.
+Testovacia odpoveď 122.
+Testovacia odpoveď 123.
+Testovacia odpoveď 124.
+Testovacia odpoveď 125.
+Testovacia odpoveď 126.
+Testovacia odpoveď 127.
+Testovacia odpoveď 128.
+Testovacia odpoveď 129.
+Testovacia odpoveď 130.
+Testovacia odpoveď 131.
+Testovacia odpoveď 132.
+Testovacia odpoveď 133.
+Testovacia odpoveď 134.
+Testovacia odpoveď 135.
+Testovacia odpoveď 136.
+Testovacia odpoveď 137.
+Testovacia odpoveď 138.
+Testovacia odpoveď 139.
+Testovacia odpoveď 140.
+Testovacia odpoveď 141.
+Testovacia odpoveď 142.
+Testovacia odpoveď 143.
+Testovacia odpoveď 144.
+Testovacia odpoveď 145.
+Testovacia odpoveď 146.
+Testovacia odpoveď 147.
+Testovacia odpoveď 148.
+Testovacia odpoveď 149.
+Testovacia odpoveď 150.
+Testovacia odpoveď 151.
+Testovacia odpoveď 152.
+Testovacia odpoveď 153.
+Testovacia odpoveď 154.
+Testovacia odpoveď 155.
+Testovacia odpoveď 156.
+Testovacia odpoveď 157.
+Testovacia odpoveď 158.
+Testovacia odpoveď 159.
+Testovacia odpoveď 160.
+Testovacia odpoveď 161.
+Testovacia odpoveď 162.
+Testovacia odpoveď 163.
+Testovacia odpoveď 164.
+Testovacia odpoveď 165.
+Testovacia odpoveď 166.
+Testovacia odpoveď 167.
+Testovacia odpoveď 168.
+Testovacia odpoveď 169.
+Testovacia odpoveď 170.
+Testovacia odpoveď 171.
+Testovacia odpoveď 172.
+Testovacia odpoveď 173.
+Testovacia odpoveď 174.
+Testovacia odpoveď 175.
+Testovacia odpoveď 176.
+Testovacia odpoveď 177.
+Testovacia odpoveď 178.
+Testovacia odpoveď 179.
+Testovacia odpoveď 180.
+Testovacia odpoveď 181.
+Testovacia odpoveď 182.
+Testovacia odpoveď 183.
+Testovacia odpoveď 184.
+Testovacia odpoveď 185.
+Testovacia odpoveď 186.
+Testovacia odpoveď 187.
+Testovacia odpoveď 188.
+Testovacia odpoveď 189.
+Testovacia odpoveď 190.
+Testovacia odpoveď 191.
+Testovacia odpoveď 192.
+Testovacia odpoveď 193.
+Testovacia odpoveď 194.
+Testovacia odpoveď 195.
+Testovacia odpoveď 196.
+Testovacia odpoveď 197.
+Testovacia odpoveď 198.
+Testovacia odpoveď 199.
+Testovacia odpoveď 200.
+Testovacia odpoveď 201.
+Testovacia odpoveď 202.
+Testovacia odpoveď 203.
+Testovacia odpoveď 204.
+Testovacia odpoveď 205.
+Testovacia odpoveď 206.
+Testovacia odpoveď 207.
+Testovacia odpoveď 208.
+Testovacia odpoveď 209.
+Testovacia odpoveď 210.
+Testovacia odpoveď 211.
+Testovacia odpoveď 212.
+Testovacia odpoveď 213.
+Testovacia odpoveď 214.
+Testovacia odpoveď 215.
+Testovacia odpoveď 216.
+Testovacia odpoveď 217.
+Testovacia odpoveď 218.
+Testovacia odpoveď 219.
+Testovacia odpoveď 220.
+Testovacia odpoveď 221.
+Testovacia odpoveď 222.
+Testovacia odpoveď 223.
+Testovacia odpoveď 224.
+Testovacia odpoveď 225.
+Testovacia odpoveď 226.
+Testovacia odpoveď 227.
+Testovacia odpoveď 228.
+Testovacia odpoveď 229.
+Testovacia odpoveď 230.
+Testovacia odpoveď 231.
+Testovacia odpoveď 232.
+Testovacia odpoveď 233.
+Testovacia odpoveď 234.
+Testovacia odpoveď 235.
+Testovacia odpoveď 236.
+Testovacia odpoveď 237.
+Testovacia odpoveď 238.
+Testovacia odpoveď 239.
+Testovacia odpoveď 240.
+Testovacia odpoveď 241.
+Testovacia odpoveď 242.
+Testovacia odpoveď 243.
+Testovacia odpoveď 244.
+Testovacia odpoveď 245.
+Testovacia odpoveď 246.
+Testovacia odpoveď 247.
+Testovacia odpoveď 248.
+Testovacia odpoveď 249.
+Testovacia odpoveď 250.
+Testovacia odpoveď 251.
+Testovacia odpoveď 252.
+Testovacia odpoveď 253.
+Testovacia odpoveď 254.
+Testovacia odpoveď 255.
+Testovacia odpoveď 256.
+Testovacia odpoveď 257.
+Testovacia odpoveď 258.
+Testovacia odpoveď 259.
+Testovacia odpoveď 260.
+Testovacia odpoveď 261.
+Testovacia odpoveď 262.
+Testovacia odpoveď 263.
+Testovacia odpoveď 264.
+Testovacia odpoveď 265.
+Testovacia odpoveď 266.
+Testovacia odpoveď 267.
+Testovacia odpoveď 268.
+Testovacia odpoveď 269.
+Testovacia odpoveď 270.
+Testovacia odpoveď 271.
+Testovacia odpoveď 272.
+Testovacia odpoveď 273.
+Testovacia odpoveď 274.
+Testovacia odpoveď 275.
+Testovacia odpoveď 276.
+Testovacia odpoveď 277.
+Testovacia odpoveď 278.
+Testovacia odpoveď 279.
+Testovacia odpoveď 280.
+Testovacia odpoveď 281.
+Testovacia odpoveď 282.
+Testovacia odpoveď 283.
+Testovacia odpoveď 284.
+Testovacia odpoveď 285.
+Testovacia odpoveď 286.
+Testovacia odpoveď 287.
+Testovacia odpoveď 288.
+Testovacia odpoveď 289.
+Testovacia odpoveď 290.
+Testovacia odpoveď 291.
+Testovacia odpoveď 292.
+Testovacia odpoveď 293.
+Testovacia odpoveď 294.
+Testovacia odpoveď 295.
+Testovacia odpoveď 296.
+Testovacia odpoveď 297.
+Testovacia odpoveď 298.
+Testovacia odpoveď 299.
+Testovacia odpoveď 300.

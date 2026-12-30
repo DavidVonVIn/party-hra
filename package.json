@@ -1,0 +1,23 @@
+{
+  "name": "stolovka",
+  "version": "1.0.0",
+  "description": "Multiplayerové stolové hry v prehliadači – Karty bez hanby (slovenská party hra v štýle Cards Against Humanity)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node test/content.js && node test/simulate.js && node test/party.js && node test/security.js && node test/golf.js 120",
+    "test:golf": "node test/golf.js 1200"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "dependencies": {
+    "express": "^4.21.2",
+    "pdfjs-dist": "4.10.38",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}

@@ -1,0 +1,15 @@
+node_modules
+node.exe
+.git
+.env
+*.zip
+*.bat
+*.ps1
+*.sh
+*.command
+README*.md
+LICENSE
+*.tgz
+compose*.yaml
+deploy
+render.yaml
